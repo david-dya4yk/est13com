@@ -43,7 +43,7 @@ const CASES = [
     img: "/assets/cases/photographer.jpg",
     imgPos: "center 22%",
     logo: "/assets/cases/photographer-logo.svg",
-    href: "https://demo.est13.com/",
+    href: "https://alexabodnar.photography/",
   },
   {
     key: "c4",
